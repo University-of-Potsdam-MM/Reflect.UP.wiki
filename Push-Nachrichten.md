@@ -2,7 +2,7 @@ Für die Zustellung von Push-Nachrichten sind drei Parteien notwendig: Ein Serve
 
 ## Push für Android
 
-Das API-Projekt findet sich unter https://code.google.com/apis/console/b/0/?noredirect#project:38438927043:overview
+Das API-Projekt findet sich unter https://console.developers.google.com/iam-admin/iam?project=api-project-38438927043
 
 ## Uniqush-Push
 
