@@ -6,18 +6,30 @@ Das API-Projekt findet sich unter https://code.google.com/apis/console/b/0/?nore
 
 ## Uniqush-Push
 
-Der GCM-Provider wird über die URL
-http://musang.soft.cs.uni-potsdam.de:9898/addpsp?service=reflectup&pushservicetype=gcm&projectid=38438927043&apikey=THE_GIVEN_API_KEY
-hinzugefügt.
+### Konfiguration der Provider
+
+Die Push-Provider (GCM für Android, APNS für iOS) müssen einmal pro Service hinzugefügt werden. Danach laufen sie ewig, es sei denn der Server geht irgendwann kaputt. Im Service werden alle angemeldet Geräte gespeichert und verwaltet.
+
+GCM-Provider
+* Hinzufügen über http://musang.soft.cs.uni-potsdam.de:9898/addpsp?service=SERVICENAME&pushservicetype=gcm&projectid=38438927043&apikey=APIKEY
+* SERVICENAME für Reflect.UP lautet reflectup
+* APIKEY gibt es unter https://console.developers.google.com/apis/credentials?project=api-project-38438927043 (Server key, der neuere). Zugriff haben Alex (gmail), Hendrik (uni-potsdam) und die CIO (uni-potsdam).
+
+APNS
+* Noch nicht eingerichtet
 
 Der Provider lässt sich über
-http://musang.soft.cs.uni-potsdam.de:9898/rmpsp?service=reflectup&pushservicetype=gcm&projectid=38438927043&apikey=THE_GIVEN_API_KEY
+http://musang.soft.cs.uni-potsdam.de:9898/rmpsp?service=SERVICENAME&pushservicetype=gcm&projectid=38438927043&apikey=APIKEY
 wieder entfernen.
 
-Smartphone-Clients tragen sich über
-http://musang.soft.cs.uni-potsdam.de:9898/subscribe?service=reflectup&subscriber=SOME_NAME&pushservicetype=gcm&regid=THE_GIVEN_REG_ID
-ein.
+### Smartphone-Abonnements
 
-Push-Nachrichten lassen sich über
-http://musang.soft.cs.uni-potsdam.de:9898/push?service=reflectup&msg=Test-Push-Nachricht&subscriber=*
-verschicken.
+Smartphone-Clients tragen sich über https://api.uni-potsdam.de/endpoints/pushAPI/subscribe?service=reflectup&subscriber=SOME_NAME&pushservicetype=gcm&regid=GIVEN_REG_ID ein. Doppelte Abonnements sollten dabei von Uniqush-Push herausgefiltert werden.
+
+Eigentlich muss im pushservicetype noch nach Provider unterschieden werden. Das kommt, sobald wir mehr als einen Provider verwenden.
+
+### Push-Nachrichten versenden
+
+Das Versenden erfolgt nach Service. Alle innerhalb eines Services gesammelten Provider werden gleichermaßen angesprochen.
+* Versand über http://musang.soft.cs.uni-potsdam.de:9898/push?service=SERVICENAME&message=Test-Push-Nachricht&title=Push-Titel&subscriber=*
+* SERVICENAME für Reflect.UP lautet reflectup
