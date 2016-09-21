@@ -6,6 +6,8 @@ Das API-Projekt findet sich unter https://code.google.com/apis/console/b/0/?nore
 
 ## Uniqush-Push
 
+[Uniqush-Push](https://uniqush.org/) ist der Server, der für uns registrierte Smartphones und Push-Provider verwaltet. Die Verwaltung erfolgt vollständig über URLs.
+
 ### Konfiguration der Provider
 
 Die Push-Provider (GCM für Android, APNS für iOS) müssen einmal pro Service hinzugefügt werden. Danach laufen sie ewig, es sei denn der Server geht irgendwann kaputt. Im Service werden alle angemeldet Geräte gespeichert und verwaltet.
