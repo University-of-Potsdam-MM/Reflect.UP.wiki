@@ -22,12 +22,16 @@ GCM-Provider
 * SERVICENAME für Reflect.UP lautet reflectup
 * APIKEY gibt es unter https://console.developers.google.com/apis/credentials?project=api-project-38438927043 (Server key, der neuere). Zugriff haben Alex (gmail), Hendrik (uni-potsdam) und die CIO (uni-potsdam).
 
-APNS
-* Noch nicht eingerichtet
-
 Der Provider lässt sich über
 http://musang.soft.cs.uni-potsdam.de:9898/rmpsp?service=SERVICENAME&pushservicetype=gcm&projectid=38438927043&apikey=APIKEY
 wieder entfernen.
+
+APNS
+* Hinzufügen über http://musang.soft.cs.uni-potsdam.de:9898/addpsp?service=SERVICENAME&pushservicetype=apns&cert=CERT_PATH&key=KEY_PATH&sandbox=false
+* CERT_PATH für Reflect.UP lautet /etc/ssl/certs/uniqush_apns_prod_cert.pem
+* KEY_PATH für Reflect.UP lautet /etc/ssl/certs/uniqush_apns_prod_key.pem
+
+APNS unterscheidet zwischen Entwicklungs- und Produktivumgebung. Für beide Umgebungen gibt es separate Zertifikate. Bisher habe ich nur die Produktivumgebung erfolgreich einrichten und ansprechen können. Die Einrichtung der Zertifikate ist weiter unten erklärt. Der Provider lässt sich über http://musang.soft.cs.uni-potsdam.de:9898/rmpsp?service=SERVICENAME&pushservicetype=apns&cert=CERT_PATH&key=KEY_PATH&sandbox=false wieder entfernen.
 
 ### Smartphone-Abonnements
 
