@@ -38,5 +38,5 @@ Eigentlich muss im pushservicetype noch nach Provider unterschieden werden. Das 
 ### Push-Nachrichten versenden
 
 Das Versenden erfolgt nach Service. Alle innerhalb eines Services gesammelten Provider werden gleichermaßen angesprochen.
-* Versand über http://musang.soft.cs.uni-potsdam.de:9898/push?service=SERVICENAME&message=Test-Push-Nachricht&title=Push-Titel&subscriber=*
+* Versand über http://musang.soft.cs.uni-potsdam.de:9898/push?service=SERVICENAME&message=Test-Push-Nachricht&msg=Test-Push-Nachricht&title=Push-Titel&subscriber=*
 * SERVICENAME für Reflect.UP lautet reflectup
