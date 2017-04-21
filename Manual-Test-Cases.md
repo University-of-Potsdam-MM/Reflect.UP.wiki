@@ -3,7 +3,7 @@
 
 2) Change the language of the application from the initial setup before logging in to one of the courses. After logging in the course the selected language must hold.
 
-3) Trigger the notification of a course. Schedule once more a notification and then cancel this notification. Check that the dialogs in both cases have the same format on device and that the app's language is held, namely, there are no english words like 'Alert' or 'OK' hardcoded in some JavaScript confirm-dialog.
+3) Trigger the notification of a course. Schedule once more a notification and then cancel this notification. Check that the dialogs in both cases have the same format on device and that the app's language is held, namely, there are no english words like 'Alert' ,'Confirm' or 'Cancel' hardcoded in some JavaScript confirm-dialog.
 
 4) Check that the problem with multilingual appointments have been solved through the following steps:
    4.1) Schedule a notification for an appointment with multilingual tags on its title and description by clicking the bell icon of its box on the Appointments page.
