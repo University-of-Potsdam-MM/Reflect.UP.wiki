@@ -1,7 +1,7 @@
 # Test-Cases
 1) Open a quizz that includes a conditinal question. Check the correct behavior of the counter. In this case, the counter must show just the current number of the question.
 
-2) Change the language of the application from the initial setup before logging in to one of the courses. After logging in and out from the course the selected language must hold.
+2) Change the language of the application from the initial setup before logging in to one of the courses. After logging in the course the selected language must hold.
 
 3) Trigger the notification of a course. Schedule once more a notification and then cancel this notification. Check that the dialogs in both cases have the same format on device and that the app's language is held, namely, there are no english words like 'Alert' or 'OK' hardcoded in some JavaScript confirm-dialog.
 
