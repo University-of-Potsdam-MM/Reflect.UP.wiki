@@ -11,7 +11,7 @@
         Appointments page. It can be the same appointment of the last step or a different one.
    4.3) Change the language of the application and go to the Appointments page.
    4.4) The bell icon of the appointment used in the step 4.1 must be activated, i.e. blue colored.
-   4.5) The appointment used in step 4.2 must be grayed out, and must not be shown on the main page of the application.
+   4.5) The appointment used in step 4.2 must be greyed out, and must not be shown on the main page of the application.
 
 5) Send a notification from the moodle system with entries in all the available languages. Check that the device dislplays it in the current language of the application.
 
