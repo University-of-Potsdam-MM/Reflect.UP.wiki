@@ -15,3 +15,7 @@ Features:
 - Notifikation studienrelevanter Termine 
 
 Achtung, die App ist noch am Anfang ihrer Entwicklung. Wir sind für hilfreiche Tipps, Verbesserungsvorschläge und Anregungen dankbar.
+
+
+## Dokumentation erstellen
+```./node_modules/.bin/jsdoc -d doc README.MD www/js/```
