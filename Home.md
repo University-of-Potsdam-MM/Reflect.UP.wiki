@@ -18,4 +18,7 @@ Achtung, die App ist noch am Anfang ihrer Entwicklung. Wir sind für hilfreiche 
 
 
 ## Dokumentation erstellen
-```./node_modules/.bin/jsdoc -d doc README.MD www/js/```
+```./node_modules/.bin/jsdoc -d docs README.MD www/js/```
+
+## Dokumentation
+- http://university-of-potsdam-mm.github.io/Reflect.UP/
