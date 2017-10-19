@@ -10,9 +10,17 @@ Wenn Dir etwas auffällt, das verbessert werden sollte, dann trage es einfach ei
 Nichts mehr verpassen – die App erinnert Dich an alle wichtigen Termine rund ums Studium. 
 
 Features:
-- Wissens- und Kompetenzreflexion
-- Feedbackfunktion
-- Notifikation studienrelevanter Termine 
+- Wissens- und Kompetenzreflexion über
+ - MC-Fragen
+ - Freitext-Fragen
+ - Single-Choice Fragen
+- Freitext-Feedback
+- Ansprechpartner
+- Anzeige studienrelevanter Termine
+ - Möglichkeit des ausblenden von Terminen
+ - Erinnerungsfunktion
+- Versenden von Push-Notifikationen
+- Verwaltung mehrere Kurse und Informationen
 
 Achtung, die App ist noch am Anfang ihrer Entwicklung. Wir sind für hilfreiche Tipps, Verbesserungsvorschläge und Anregungen dankbar.
 
