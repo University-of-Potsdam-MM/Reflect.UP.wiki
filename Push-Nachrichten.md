@@ -1,3 +1,8 @@
+## Bereitstellung von UNiqush
+
+- https://github.com/uniqush/uniqush-push
+- https://github.com/beevelop/docker-uniqush
+
 Für die Zustellung von Push-Nachrichten sind drei Parteien notwendig: Ein Server (uniqush-push in unserem Fall), ein Netzwerk (bei Android zum Beispiel das GCM) und ein empfangendes Smartphone. Eine Einführung gibt es unter http://www.androidhive.info/2012/10/android-push-notifications-using-google-cloud-messaging-gcm-php-and-mysql/.
 
 ## Push für Android
